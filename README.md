@@ -94,7 +94,7 @@ class Samuel:
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=S-Team0099&hide_border=true&theme=tokyonight&stroke=3874ff&ring=3874ff&fire=3874ff&currStreakLabel=3874ff" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=S-Team0099&hide_border=true&theme=tokyonight&stroke=3874ff&ring=3874ff&fire=3874ff&currStreakLabel=3874ff" alt="streak" />
 
 <br/><br/>
 
