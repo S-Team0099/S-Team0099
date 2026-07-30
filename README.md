@@ -1,6 +1,6 @@
 <!--
   ┌─────────────────────────────────────────────────────────────────┐
-  │  README de perfil de GitHub — shuincho (@S-Team0099)         │
+  │  README de perfil de GitHub — shuincho (@S-Team0099)              │
   │  Colócalo en un repo llamado EXACTAMENTE igual que tu usuario:   │
   │      S-Team0099/S-Team0099   →  archivo  README.md                   │
   │  Si tu usuario real es otro, reemplaza "S-Team0099" en todo el     │
@@ -11,7 +11,7 @@
 <!-- ══════════════ ENCABEZADO ══════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Samuel%20Huincho&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Full-Stack&descSize=20&descAlignY=58" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=shuincho&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Full-Stack&descSize=20&descAlignY=58" alt="header" />
 
 <a href="https://github.com/S-Team0099">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3874FF&center=true&vCenter=true&width=560&lines=Desarrollador+Full-Stack;FastAPI+%C2%B7+Vue+3+%C2%B7+PostgreSQL;Construyo+sistemas+web+de+gesti%C3%B3n;Del+dise%C3%B1o+UI+al+despliegue+en+la+nube" alt="typing" />
@@ -25,7 +25,7 @@
 ## 👋 Sobre mí
 
 ```python
-class Samuel:
+class Shuincho:
     def __init__(self):
         self.rol        = "Desarrollador Full-Stack"
         self.ubicacion  = "Perú 🇵🇪"
@@ -85,20 +85,19 @@ class Samuel:
 <br/>
 
 <!-- ══════════════ ESTADÍSTICAS ══════════════ -->
-## 📊 Estadísticas de GitHub
+## 📊 GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=S-Team0099&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&icon_color=3874ff&title_color=3874ff" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Team0099&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=3874ff" alt="top langs" />
+![Seguidores](https://img.shields.io/github/followers/S-Team0099?label=Seguidores&style=for-the-badge&logo=github&labelColor=1a1b27&color=3874ff)
+![Visitas](https://komarev.com/ghpvc/?username=S-Team0099&label=Visitas%20al%20perfil&style=for-the-badge&color=3874ff)
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=S-Team0099&hide_border=true&theme=tokyonight&stroke=3874ff&ring=3874ff&fire=3874ff&currStreakLabel=3874ff" alt="streak" />
-
-<br/><br/>
-
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=S-Team0099&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies" />
+<!-- Tarjetas visuales (servicio gratuito de terceros). Si alguna vez salen
+     rotas es porque ese servicio está saturado; se recupera solo. -->
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=S-Team0099&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&icon_color=3874ff&title_color=3874ff&cache_seconds=21600" alt="stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Team0099&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=3874ff&cache_seconds=21600" alt="top langs" />
 
 </div>
 
