@@ -1,6 +1,6 @@
 <!--
   ┌─────────────────────────────────────────────────────────────────┐
-  │  README de perfil de GitHub — Samuel Huincho (@S-Team0099)         │
+  │  README de perfil de GitHub — shuincho (@S-Team0099)         │
   │  Colócalo en un repo llamado EXACTAMENTE igual que tu usuario:   │
   │      S-Team0099/S-Team0099   →  archivo  README.md                   │
   │  Si tu usuario real es otro, reemplaza "S-Team0099" en todo el     │
